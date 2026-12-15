@@ -1,5 +1,17 @@
 // swift-tools-version: 6.4
 
+//===----------------------------------------------------------------------===//
+//
+// This source file is part of the Swift.org open source project
+//
+// Copyright (c) 2025 Apple Inc. and the Swift project authors
+// Licensed under Apache License v2.0 with Runtime Library Exception
+//
+// See https://swift.org/LICENSE.txt for license information
+// See https://swift.org/CONTRIBUTORS.txt for the list of Swift project authors
+//
+//===----------------------------------------------------------------------===//
+
 import PackageDescription
 
 #if os(Windows)
@@ -40,7 +52,7 @@ var products: [PackageDescription.Product] =
     .library(name: "Minidump", targets: ["Minidump"]),
     .library(name: "MSVCNameDemangler", targets: ["MSVCNameDemangler"]),
     .library(
-      name: "SwiftSymbolicate", type: .dynamic,
+      name: "SwiftSymbolicate",
       targets: [
         "SwiftSymbolicate"
       ]),
@@ -169,7 +181,7 @@ let package = Package(
   dependencies: [
     .package(url: "https://github.com/apple/swift-argument-parser.git", from: "1.3.0"),
     .package(
-      url: "https://github.com/swiftlang/swift-subprocess.git", branch: "main",
+      url: "https://github.com/swiftlang/swift-subprocess.git", from: "1.0.0",
       traits: ["SubprocessFoundation"]),
   ],
   targets: targets
