@@ -1,16 +1,4 @@
-// swift-tools-version: 6.2
-
-//===----------------------------------------------------------------------===//
-//
-// This source file is part of the Swift.org open source project
-//
-// Copyright (c) 2025 Apple Inc. and the Swift project authors
-// Licensed under Apache License v2.0 with Runtime Library Exception
-//
-// See https://swift.org/LICENSE.txt for license information
-// See https://swift.org/CONTRIBUTORS.txt for the list of Swift project authors
-//
-//===----------------------------------------------------------------------===//
+// swift-tools-version: 6.4
 
 import PackageDescription
 
@@ -44,6 +32,10 @@ var products: [PackageDescription.Product] =
     .executable(
       name: "crashMeOpenFds",
       targets: ["crashMeOpenFds"]
+    ),
+    .executable(
+      name: "crashMeAsync",
+      targets: ["crashMeAsync"]
     ),
     .library(name: "Minidump", targets: ["Minidump"]),
     .library(name: "MSVCNameDemangler", targets: ["MSVCNameDemangler"]),
@@ -86,6 +78,9 @@ var targets: [PackageDescription.Target] =
     ),
     .executableTarget(
       name: "crashMeOpenFds"
+    ),
+    .executableTarget(
+      name: "crashMeAsync"
     ),
   ]
 
