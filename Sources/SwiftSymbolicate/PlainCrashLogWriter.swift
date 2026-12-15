@@ -20,7 +20,7 @@ import Runtime
 @_spi(Internal) import Runtime
 
 #if os(Windows)
-import WinSDK
+  import WinSDK
 #endif
 
 /// The output width strategy for formatted crash log output.
@@ -103,8 +103,8 @@ public enum LogWidth {
         let stdOutHandle = HANDLE(bitPattern: _get_osfhandle(_fileno(stdout)))!
         var consoleInfo = CONSOLE_SCREEN_BUFFER_INFO()
         if GetConsoleScreenBufferInfo(
-            stdOutHandle,
-            &consoleInfo)
+          stdOutHandle,
+          &consoleInfo)
         {
           formattedWidth = Int(consoleInfo.dwSize.X)
         }
