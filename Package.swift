@@ -45,6 +45,10 @@ var products: [PackageDescription.Product] =
       name: "crashMeOpenFds",
       targets: ["crashMeOpenFds"]
     ),
+    .executable(
+      name: "crashMeAsync",
+      targets: ["crashMeAsync"]
+    ),
     .library(name: "Minidump", targets: ["Minidump"]),
     .library(name: "MSVCNameDemangler", targets: ["MSVCNameDemangler"]),
     .library(
@@ -86,6 +90,9 @@ var targets: [PackageDescription.Target] =
     ),
     .executableTarget(
       name: "crashMeOpenFds"
+    ),
+    .executableTarget(
+      name: "crashMeAsync"
     ),
   ]
 
